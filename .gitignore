@@ -1,0 +1,80 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+
+# VSCode
+.vscode/
+
+# uv
+.uv/
+
+# Logs
+logs/
+*.log
+
+# Virtualenv (alt names)
+env/
+.env
+.env.*
+!.env.example
+
+# Build / distribution
+build/
+dist/
+*.egg-info/
+*.egg
+wheelhouse/
+
+# Coverage / reports
+.coverage
+coverage.xml
+htmlcov/
+pytestdebug.log
+
+# MyPy / type checker
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre / Pytype
+.pyre/
+.pytype/
+
+# Cache / tooling
+.cache/
+.ruff_cache/
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Local data / temp
+tmp/
+temp/
+*.tmp
+
+# Security
+*.pem
+*.key
+
+# Logs (extra)
+wxauto_logs/
+
+# Lock files (optional keep uv.lock)
+poetry.lock
+Pipfile.lock
+yarn.lock
+package-lock.json
+pnpm-lock.yaml
+dev/

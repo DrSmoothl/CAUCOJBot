@@ -1,0 +1,21 @@
+# RankBot 配置文件（依据 rankbot/config.py）
+# 提示：布尔用 true/false；时间单位：秒/小时；中文名称需与微信中一致。
+
+[rankbot]
+# 主消息轮询间隔（秒）：处理微信消息的循环 sleep 时间
+poll_interval = 1.0
+
+# Codeforces API 轮询间隔（秒）：每隔多少秒检查一次比赛列表
+cf_poll_interval = 60.0
+
+# 开赛前提醒窗口（小时）：距离开始时间小于该阈值就推送提醒
+cf_notify_before_hours = 8.0
+
+# 是否使用 Mock 客户端（无微信环境建议 true）
+use_mock = false
+
+# 需要监听/提醒的群聊名称列表（精确匹配）
+watch_groups = []
+
+# 需要监听/提醒的私聊联系人名称列表（精确匹配）
+watch_friends = ["墨梓柒MotricSeven"]

@@ -1,0 +1,35 @@
+[project]
+name = "rankbot"
+version = "0.1.0"
+description = "RankBot: 基于 Wxauto 的自助查分与比赛提醒机器人（项目框架）"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+  { name = "CAUCOJ", email = "dev@example.com" }
+]
+dependencies = [
+  # Wxauto: Windows 微信 PC 客户端自动化
+  "wxauto",
+  "python-dotenv",
+  "loguru",
+  "tomli; python_version < '3.11'",
+  "requests",
+]
+
+[project.scripts]
+rankbot = "rankbot.main:main"
+
+[tool.uv]
+dev-dependencies = [
+  "pytest",
+  "types-python-dateutil",
+]
+package = true
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["rankbot*"]
+exclude = ["tests*", "logs*"]
